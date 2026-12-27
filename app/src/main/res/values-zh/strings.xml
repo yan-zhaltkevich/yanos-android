@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text only this app has. The rest comes from the web app: strings_web.xml. -->
+<resources>
+    <string name="signin_no_account">请先在这部手机上添加 Google 账户，然后重试。</string>
+    <string name="too_big_short">超过 20 MB：请在 Telegram 中打开</string>
+    <string name="big_file_app">此文件超过 20 MB，Telegram 不会把这么大的文件交给应用。请发送到你的 Telegram 并在那里打开。</string>
+    <string name="version_s">版本 %1$s</string>
+    <string name="upd_auto_app">YanOS 会自动在 GitHub 上查找新版本</string>
+    <string name="upd_downloading">正在下载更新…</string>
+    <string name="upd_allow">请允许 YanOS 安装应用，然后再点一次“更新”。</string>
+    <string name="upd_failed">无法安装更新</string>
+    <string name="upd_conflict">这份 YanOS 使用了不同的签名密钥。请先卸载一次，再从 GitHub 安装新版本。</string>
+    <string name="upd_open_github">在 GitHub 上打开</string>
+    <string name="open_failed">这部手机上没有能打开此文件的应用</string>
+    <string name="download_started">正在下载到“下载”文件夹</string>
+    <string name="dev_pick">选择 ZIP</string>
+    <string name="dev_pick_s">最大 40 MB，里面要有 index.html</string>
+    <string name="dl_title">手机上的音乐</string>
+    <string name="dl_all">下载全部音乐</string>
+    <string name="dl_all_s">歌曲无需联网即可播放，不会重复消耗流量。</string>
+    <string name="dl_wifi">仅在 Wi-Fi 下</string>
+    <string name="dl_status">手机上已有 %1$d / %2$d · %3$s</string>
+    <string name="dl_waiting">等待 Wi-Fi</string>
+    <string name="dl_running">正在下载 %1$d / %2$d…</string>
+    <string name="dl_remove">删除已下载的音乐</string>
+    <string name="dl_remove_q">要从这部手机删除音乐吗？</string>
+    <string name="dl_remove_s">歌曲仍保留在 YanOS 和 Telegram 中，只删除这部手机上的副本。</string>
+    <string name="dl_one">下载到手机</string>
+    <string name="dl_one_remove">从手机删除</string>
+    <string name="dl_notif">正在下载音乐</string>
+    <string name="dl_channel">音乐下载</string>
+    <string name="dl_not_here">未下载</string>
+    <string name="offline_bar">没有网络 · 已下载的音乐仍可播放</string>
+    <string name="offline_tab_s">联网后即可打开。已下载的音乐无需网络也能播放。</string>
+    <string name="open_music">打开音乐</string>
+    <string name="edit">编辑</string>
+    <string name="edit_t">歌曲信息</string>
+    <string name="tag_title">标题</string>
+    <string name="tag_artist">艺术家</string>
+    <string name="tag_album">专辑</string>
+    <string name="tag_year">年份</string>
+    <string name="tag_genre">流派</string>
+    <string name="tag_track">音轨号</string>
+    <string name="cover_pick">更换封面</string>
+    <string name="cover_remove">移除封面</string>
+    <string name="cover_none">无封面</string>
+    <string name="save">保存</string>
+    <string name="saving">正在保存…</string>
+    <string name="saved_song">已保存到文件和 YanOS</string>
+    <string name="edit_loading">正在打开文件…</string>
+    <string name="edit_note">更改会直接写入 MP3 文件，然后替换 YanOS 和你的 Telegram 聊天中的旧文件。</string>
+    <string name="edit_mp3_only">目前只能编辑 MP3 文件。</string>
+</resources>

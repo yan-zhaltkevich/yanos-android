@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text only this app has. The rest comes from the web app: strings_web.xml. -->
+<resources>
+    <string name="signin_no_account">Сначала добавьте аккаунт Google на этот телефон, затем попробуйте ещё раз.</string>
+    <string name="too_big_short">Больше 20 МБ: откройте в Telegram</string>
+    <string name="big_file_app">Файл больше 20 МБ, а такие Telegram не отдаёт приложениям. Отправьте его в свой Telegram и откройте там.</string>
+    <string name="version_s">Версия %1$s</string>
+    <string name="upd_auto_app">YanOS сам ищет новые версии на GitHub</string>
+    <string name="upd_downloading">Скачиваю обновление…</string>
+    <string name="upd_allow">Разрешите YanOS устанавливать приложения и снова нажмите «Обновить».</string>
+    <string name="upd_failed">Не получилось установить обновление</string>
+    <string name="upd_conflict">Эта копия YanOS подписана другим ключом. Удалите её один раз и установите новую версию с GitHub.</string>
+    <string name="upd_open_github">Открыть на GitHub</string>
+    <string name="open_failed">На телефоне нет приложения, которое откроет этот файл</string>
+    <string name="download_started">Скачивается в «Загрузки»</string>
+    <string name="dev_pick">Выбрать ZIP</string>
+    <string name="dev_pick_s">До 40 МБ, внутри index.html</string>
+    <string name="dl_title">Музыка на телефоне</string>
+    <string name="dl_all">Скачать всю музыку</string>
+    <string name="dl_all_s">Песни играют без интернета и не тратят трафик второй раз.</string>
+    <string name="dl_wifi">Только по Wi-Fi</string>
+    <string name="dl_status">На телефоне %1$d из %2$d · %3$s</string>
+    <string name="dl_waiting">Ждёт Wi-Fi</string>
+    <string name="dl_running">Скачиваю %1$d из %2$d…</string>
+    <string name="dl_remove">Удалить скачанную музыку</string>
+    <string name="dl_remove_q">Удалить музыку с телефона?</string>
+    <string name="dl_remove_s">Песни останутся в YanOS и в Telegram. Удалятся только копии на этом телефоне.</string>
+    <string name="dl_one">Скачать на телефон</string>
+    <string name="dl_one_remove">Удалить с телефона</string>
+    <string name="dl_notif">Скачиваю музыку</string>
+    <string name="dl_channel">Скачивание музыки</string>
+    <string name="dl_not_here">Не скачано</string>
+    <string name="offline_bar">Нет интернета · скачанная музыка играет</string>
+    <string name="offline_tab_s">Откроется, когда появится интернет. Скачанная музыка играет и без него.</string>
+    <string name="open_music">Открыть музыку</string>
+    <string name="edit">Изменить</string>
+    <string name="edit_t">О песне</string>
+    <string name="tag_title">Название</string>
+    <string name="tag_artist">Исполнитель</string>
+    <string name="tag_album">Альбом</string>
+    <string name="tag_year">Год</string>
+    <string name="tag_genre">Жанр</string>
+    <string name="tag_track">Номер трека</string>
+    <string name="cover_pick">Сменить обложку</string>
+    <string name="cover_remove">Убрать обложку</string>
+    <string name="cover_none">Без обложки</string>
+    <string name="save">Сохранить</string>
+    <string name="saving">Сохраняю…</string>
+    <string name="saved_song">Сохранено в файле и в YanOS</string>
+    <string name="edit_loading">Открываю файл…</string>
+    <string name="edit_note">Изменения записываются прямо в MP3-файл. Потом он заменяет старый файл в YanOS и в вашем чате в Telegram.</string>
+    <string name="edit_mp3_only">Пока можно изменять только MP3-файлы.</string>
+</resources>

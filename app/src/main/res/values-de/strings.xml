@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text only this app has. The rest comes from the web app: strings_web.xml. -->
+<resources>
+    <string name="signin_no_account">Füge zuerst ein Google-Konto auf diesem Telefon hinzu und versuche es dann noch einmal.</string>
+    <string name="too_big_short">Über 20 MB: in Telegram öffnen</string>
+    <string name="big_file_app">Die Datei ist größer als 20 MB, und solche Dateien gibt Telegram nicht an Apps heraus. Schick sie an dein Telegram und öffne sie dort.</string>
+    <string name="version_s">Version %1$s</string>
+    <string name="upd_auto_app">YanOS sucht selbst auf GitHub nach neuen Versionen</string>
+    <string name="upd_downloading">Update wird geladen …</string>
+    <string name="upd_allow">Erlaube YanOS, Apps zu installieren, und tippe dann noch einmal auf Aktualisieren.</string>
+    <string name="upd_failed">Das Update ließ sich nicht installieren</string>
+    <string name="upd_conflict">Diese YanOS-Kopie ist mit einem anderen Schlüssel signiert. Deinstalliere sie einmal und installiere die neue Version von GitHub.</string>
+    <string name="upd_open_github">Auf GitHub öffnen</string>
+    <string name="open_failed">Keine App auf diesem Telefon kann diese Datei öffnen</string>
+    <string name="download_started">Wird in Downloads geladen</string>
+    <string name="dev_pick">ZIP auswählen</string>
+    <string name="dev_pick_s">Bis 40 MB, mit index.html darin</string>
+    <string name="dl_title">Musik auf diesem Telefon</string>
+    <string name="dl_all">Ganze Musik laden</string>
+    <string name="dl_all_s">Songs spielen ohne Internet und verbrauchen kein zweites Mal Daten.</string>
+    <string name="dl_wifi">Nur über WLAN</string>
+    <string name="dl_status">%1$d von %2$d auf dem Telefon · %3$s</string>
+    <string name="dl_waiting">Wartet auf WLAN</string>
+    <string name="dl_running">Lade %1$d von %2$d …</string>
+    <string name="dl_remove">Geladene Musik entfernen</string>
+    <string name="dl_remove_q">Musik von diesem Telefon entfernen?</string>
+    <string name="dl_remove_s">Deine Songs bleiben in YanOS und in Telegram. Nur die Kopien auf diesem Telefon werden gelöscht.</string>
+    <string name="dl_one">Aufs Telefon laden</string>
+    <string name="dl_one_remove">Vom Telefon entfernen</string>
+    <string name="dl_notif">Musik wird geladen</string>
+    <string name="dl_channel">Musik-Downloads</string>
+    <string name="dl_not_here">Nicht geladen</string>
+    <string name="offline_bar">Kein Internet · geladene Musik spielt weiter</string>
+    <string name="offline_tab_s">Das öffnet sich, sobald das Internet zurück ist. Geladene Musik spielt auch ohne.</string>
+    <string name="open_music">Musik öffnen</string>
+    <string name="edit">Bearbeiten</string>
+    <string name="edit_t">Songdetails</string>
+    <string name="tag_title">Titel</string>
+    <string name="tag_artist">Interpret</string>
+    <string name="tag_album">Album</string>
+    <string name="tag_year">Jahr</string>
+    <string name="tag_genre">Genre</string>
+    <string name="tag_track">Titelnummer</string>
+    <string name="cover_pick">Cover ändern</string>
+    <string name="cover_remove">Cover entfernen</string>
+    <string name="cover_none">Kein Cover</string>
+    <string name="save">Speichern</string>
+    <string name="saving">Wird gespeichert …</string>
+    <string name="saved_song">In der Datei und in YanOS gespeichert</string>
+    <string name="edit_loading">Datei wird geöffnet …</string>
+    <string name="edit_note">Die Änderungen werden direkt in die MP3-Datei geschrieben. Sie ersetzt dann die alte Datei in YanOS und in deinem Telegram-Chat.</string>
+    <string name="edit_mp3_only">Bearbeiten geht vorerst nur bei MP3-Dateien.</string>
+</resources>

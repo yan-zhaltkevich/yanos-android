@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Text only this app has. The rest comes from the web app: strings_web.xml. -->
+<resources>
+    <string name="signin_no_account">Najpierw dodaj konto Google na tym telefonie, a potem spróbuj ponownie.</string>
+    <string name="too_big_short">Ponad 20 MB: otwórz w Telegramie</string>
+    <string name="big_file_app">Ten plik ma ponad 20 MB, a Telegram nie udostępnia takich plików aplikacjom. Wyślij go do swojego Telegrama i otwórz tam.</string>
+    <string name="version_s">Wersja %1$s</string>
+    <string name="upd_auto_app">YanOS sam sprawdza nowe wersje na GitHubie</string>
+    <string name="upd_downloading">Pobieram aktualizację…</string>
+    <string name="upd_allow">Pozwól YanOS instalować aplikacje i naciśnij Aktualizuj jeszcze raz.</string>
+    <string name="upd_failed">Nie udało się zainstalować aktualizacji</string>
+    <string name="upd_conflict">Ta kopia YanOS jest podpisana innym kluczem. Odinstaluj ją raz i zainstaluj nową wersję z GitHuba.</string>
+    <string name="upd_open_github">Otwórz na GitHubie</string>
+    <string name="open_failed">Na tym telefonie nie ma aplikacji, która otworzy ten plik</string>
+    <string name="download_started">Pobieranie do folderu Pobrane</string>
+    <string name="dev_pick">Wybierz ZIP</string>
+    <string name="dev_pick_s">Do 40 MB, z index.html w środku</string>
+    <string name="dl_title">Muzyka na telefonie</string>
+    <string name="dl_all">Pobierz całą muzykę</string>
+    <string name="dl_all_s">Utwory grają bez internetu i nie zużywają danych drugi raz.</string>
+    <string name="dl_wifi">Tylko przez Wi-Fi</string>
+    <string name="dl_status">Na telefonie %1$d z %2$d · %3$s</string>
+    <string name="dl_waiting">Czeka na Wi-Fi</string>
+    <string name="dl_running">Pobieram %1$d z %2$d…</string>
+    <string name="dl_remove">Usuń pobraną muzykę</string>
+    <string name="dl_remove_q">Usunąć muzykę z telefonu?</string>
+    <string name="dl_remove_s">Utwory zostaną w YanOS i w Telegramie. Znikną tylko kopie na tym telefonie.</string>
+    <string name="dl_one">Pobierz na telefon</string>
+    <string name="dl_one_remove">Usuń z telefonu</string>
+    <string name="dl_notif">Pobieram muzykę</string>
+    <string name="dl_channel">Pobieranie muzyki</string>
+    <string name="dl_not_here">Niepobrane</string>
+    <string name="offline_bar">Brak internetu · pobrana muzyka gra</string>
+    <string name="offline_tab_s">Otworzy się, gdy wróci internet. Pobrana muzyka gra i bez niego.</string>
+    <string name="open_music">Otwórz Muzykę</string>
+    <string name="edit">Edytuj</string>
+    <string name="edit_t">O utworze</string>
+    <string name="tag_title">Tytuł</string>
+    <string name="tag_artist">Wykonawca</string>
+    <string name="tag_album">Album</string>
+    <string name="tag_year">Rok</string>
+    <string name="tag_genre">Gatunek</string>
+    <string name="tag_track">Numer utworu</string>
+    <string name="cover_pick">Zmień okładkę</string>
+    <string name="cover_remove">Usuń okładkę</string>
+    <string name="cover_none">Bez okładki</string>
+    <string name="save">Zapisz</string>
+    <string name="saving">Zapisuję…</string>
+    <string name="saved_song">Zapisano w pliku i w YanOS</string>
+    <string name="edit_loading">Otwieram plik…</string>
+    <string name="edit_note">Zmiany trafiają prosto do pliku MP3. Potem zastępuje on stary plik w YanOS i w Twoim czacie w Telegramie.</string>
+    <string name="edit_mp3_only">Na razie można edytować tylko pliki MP3.</string>
+</resources>
