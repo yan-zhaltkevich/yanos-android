@@ -12,7 +12,11 @@ import androidx.compose.material3.Typography
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import android.app.Activity
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.platform.LocalView
+import androidx.core.view.WindowCompat
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
@@ -117,6 +121,17 @@ fun YanosTheme(mode: ThemeMode = ThemeMode.Auto, accent: Accent = Accent.Blue, c
         extraSmall = RoundedCornerShape(10.dp), small = RoundedCornerShape(14.dp), medium = RoundedCornerShape(18.dp),
         large = RoundedCornerShape(24.dp), extraLarge = RoundedCornerShape(30.dp),
     )
+    // The status bar and navigation bar icons follow YanOS's theme, not the phone's: light icons on the dark theme.
+    val view = LocalView.current
+    if (!view.isInEditMode) {
+        SideEffect {
+            val window = (view.context as? Activity)?.window ?: return@SideEffect
+            WindowCompat.getInsetsController(window, view).apply {
+                isAppearanceLightStatusBars = !dark
+                isAppearanceLightNavigationBars = !dark
+            }
+        }
+    }
     CompositionLocalProvider(LocalY provides c) {
         MaterialTheme(colorScheme = scheme, typography = type, shapes = shapes, content = content)
     }

@@ -17,6 +17,12 @@ each in its own sealed box, as they do in the web app.
 - **Settings**: your account, Telegram (link and unlink), light, dark or system theme with five accent colours,
   the app's language, updates from GitHub Releases, Developer (publish a mini-app from a ZIP) and admin+.
 
+## Install
+
+Download `yanos-<version>.apk` from [Releases](https://github.com/yan-zhaltkevich/yanos-android/releases) and open it on
+the phone (Android 10 or newer). After that YanOS looks for new versions there by itself, and *Settings → Updates*
+installs them.
+
 ## How it works
 
 - **Sign-in.** The system Google account sheet (Credential Manager) gives a Google ID token, Firebase Auth turns it
